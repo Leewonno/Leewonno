@@ -18,9 +18,6 @@
 - ErounSoft - 2025.12 ~ 2026.03
 - SeoulSoft - 2024.04 ~ 2025.11
 
-#### Contact
-dldnjssh123@naver.com <br/>
-
 <!--
 <div>
   <img src="https://img.shields.io/badge/Typescript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
